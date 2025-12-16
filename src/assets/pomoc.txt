@@ -1,0 +1,188 @@
+Evo liste 100 osnovnih Tailwind CSS klasa koje će ti pomoći da brzo stilizuješ elemente:  
+
+### **1. Boje (Background & Text)**  
+1. `bg-red-500` – Crvena pozadina  
+2. `bg-blue-500` – Plava pozadina  
+3. `bg-green-500` – Zelena pozadina  
+4. `bg-gray-200` – Svetlo siva pozadina  
+5. `text-white` – Bela boja teksta  
+6. `text-black` – Crna boja teksta  
+7. `text-gray-500` – Siva boja teksta  
+8. `text-red-600` – Tamno crvena boja teksta  
+9. `text-blue-700` – Tamno plava boja teksta  
+10. `text-green-800` – Tamno zelena boja teksta  
+
+### **2. Dimenzije (Width & Height)**  
+11. `w-full` – Širina 100%  
+12. `w-1/2` – Pola širine  
+13. `w-1/4` – Četvrtina širine  
+14. `w-[200px]` – Prilagođena širina  
+15. `h-full` – Visina 100%  
+16. `h-1/3` – Trećina visine  
+17. `h-[20vh]` – 20% visine ekrana  
+18. `min-w-[100px]` – Minimalna širina  
+19. `max-w-lg` – Maksimalna širina na `lg` veličini  
+20. `max-h-[300px]` – Maksimalna visina  
+
+### **3. Margine & Padding**  
+21. `m-4` – Margina 1rem  
+22. `mt-2` – Margina gore  
+23. `mb-6` – Margina dole  
+24. `ml-auto` – Automatska leva margina  
+25. `mr-auto` – Automatska desna margina  
+26. `p-4` – Padding na sve strane  
+27. `px-6` – Horizontalni padding  
+28. `py-8` – Vertikalni padding  
+29. `pt-10` – Padding gore  
+30. `pb-5` – Padding dole  
+
+### **4. Fleksibilni raspored (Flexbox)**  
+31. `flex` – Aktivira flexbox  
+32. `flex-row` – Horizontalni raspored  
+33. `flex-col` – Vertikalni raspored  
+34. `items-center` – Centriranje po Y osi  
+35. `justify-center` – Centriranje po X osi  
+36. `justify-between` – Razmak između elemenata  
+37. `justify-around` – Ravnomerni razmak  
+38. `justify-end` – Poravnanje desno  
+39. `flex-wrap` – Omogućava prelamanje elemenata  
+40. `gap-4` – Razmak između elemenata  
+
+### **5. Grid raspored**  
+41. `grid` – Aktivira grid  
+42. `grid-cols-3` – Tri kolone  
+43. `grid-rows-2` – Dva reda  
+44. `gap-2` – Razmak između elemenata  
+45. `col-span-2` – Element zauzima dve kolone  
+46. `row-span-3` – Element zauzima tri reda  
+47. `place-items-center` – Centriranje elemenata  
+48. `place-content-between` – Razmak između redova i kolona  
+49. `auto-rows-min` – Minimalna visina redova  
+50. `auto-cols-max` – Maksimalna širina kolona  
+
+### **6. Tekst i fontovi**  
+51. `font-bold` – Podebljan tekst  
+52. `font-light` – Svetla debljina fonta  
+53. `italic` – Kurziv  
+54. `uppercase` – Velika slova  
+55. `lowercase` – Mala slova  
+56. `capitalize` – Prvo slovo veliko  
+57. `text-xs` – Vrlo mali tekst  
+58. `text-lg` – Veliki tekst  
+59. `text-2xl` – Veći tekst  
+60. `tracking-wide` – Razmak između slova  
+
+### **7. Obrubi i senke**  
+61. `border` – Osnovni obrub  
+62. `border-2` – Deblji obrub  
+63. `border-red-500` – Crveni obrub  
+64. `border-gray-300` – Svetlo sivi obrub  
+65. `rounded` – Blago zaobljeni uglovi  
+66. `rounded-lg` – Veće zaobljenje  
+67. `rounded-full` – Potpuno zaobljeni elementi  
+68. `shadow` – Blaga senka  
+69. `shadow-md` – Srednja senka  
+70. `shadow-lg` – Velika senka  
+
+### **8. Pozicioniranje**  
+71. `relative` – Relativna pozicija  
+72. `absolute` – Apsolutna pozicija  
+73. `top-0` – Pozicija na vrhu  
+74. `left-0` – Pozicija levo  
+75. `right-0` – Pozicija desno  
+76. `bottom-0` – Pozicija dole  
+77. `z-10` – Viši Z-index  
+78. `z-50` – Najviši Z-index  
+79. `sticky` – Element ostaje zalepljen  
+80. `fixed` – Element fiksiran u ekranu  
+
+### **9. Interakcije (Hover & Fokus)**  
+81. `hover:bg-blue-700` – Menja boju pozadine na hover  
+82. `hover:text-red-500` – Menja boju teksta na hover  
+83. `hover:underline` – Podvlači tekst na hover  
+84. `focus:ring-2` – Dodaje prsten na fokus  
+85. `focus:outline-none` – Uklanja outline na fokus  
+86. `active:bg-gray-800` – Menja boju na klik  
+87. `disabled:opacity-50` – Smanjuje vidljivost kada je isključeno  
+88. `group-hover:block` – Prikazuje element kada se pređe preko roditelja  
+89. `group-hover:text-blue-400` – Menja boju teksta unutar grupe  
+90. `group-hover:scale-105` – Povećava element u grupi  
+
+### **10. Transformacije & Animacije**  
+91. `scale-110` – Povećava element  
+92. `rotate-45` – Rotira za 45 stepeni  
+93. `translate-x-4` – Pomera element desno  
+94. `translate-y-4` – Pomera element dole  
+95. `transition-all` – Animacija svih promena  
+96. `duration-500` – Trajanje animacije 500ms  
+97. `ease-in-out` – Glatka animacija  
+98. `animate-bounce` – Element poskakuje  
+99. `animate-pulse` – Element pulsira  
+100. `animate-spin` – Element se okreće  
+
+rounded-full
+Pridruživanje mojim časovima jednostavno je i brzo! Sve što treba da uradite je da me kontaktirate putem email-a ili telefona, i rezervišete svoje mesto. Časovi se održavaju u mom kreativnom ateljeu, gde ćete imati sve potrebne materijale i prostor za rad.
+
+Nakon što se prijavite, dobićete sve informacije o rasporedu i potrebnim pripremama. Nema prethodnog iskustva – svi su dobrodošli, bilo da ste prvi put sa glinom ili već imate neko osnovno znanje.
+
+Ne čekajte, umetnost vas zove! Prijavite se i započnite svoje vajarsko putovanje danas.
+
+
+
+
+
+
+
+
+
+
+
+{/* Levi deo - Kontakt informacije */}
+      <div className="w-1/2 flex flex-col items-center justify-center  p-10">
+        {/* Naslov i opis */}
+        <div className="text-center mb-10">
+          <h1 className="text-4xl font-bold text-[#221c17]">Za više informacija kontaktirajte nas</h1>
+          <p className="text-[#221c17] mt-2">Javite nam se i saznajte kako možemo pomoći.</p>
+        </div>
+
+        {/* Kontakt kartice */}
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 w-full max-w-3xl">
+          {/* Kartica - Prodaja */}
+          <div className=" shadow-md rounded-lg p-6 text-center border transition-transform transform hover:scale-105 hover:shadow-lg bg-[#f2eeee]">
+            <h3 className="text-lg font-semibold text-[#221c17]">Razgovor sa prodajom</h3>
+            <p className="text-gray-600 mt-1">Razgovarajte sa našim timom.</p>
+            <a href="mailto:sales@example.com" className="text-blue-600 font-medium mt-2 inline-block">sales@example.com</a>
+          </div>
+
+          {/* Kartica - Podrška */}
+          <div className=" shadow-md rounded-lg p-6 text-center border transition-transform transform hover:scale-105 hover:shadow-lg bg-[#f2eeee]">
+            <h3 className="text-lg font-semibold text-[#221c17]">Razgovor sa predavačem</h3>
+            <p className="text-gray-600 mt-1">Tu smo da pomognemo.</p>
+            <a href="mailto:support@example.com" className="text-blue-600 font-medium mt-2 inline-block">support@example.com</a>
+          </div>
+
+          {/* Kartica - Lokacija */}
+          <div className=" shadow-md rounded-lg p-6 text-center border transition-transform transform hover:scale-105 hover:shadow-lg bg-[#f2eeee]">
+            <h3 className="text-lg font-semibold text-[#221c17]">Posetite nas</h3>
+            <p className="text-gray-600 mt-1">Naš atelje</p>
+            <a href="#" className="text-blue-600 font-medium mt-2 inline-block">Pogledajte na mapi</a>
+          </div>
+
+          {/* Kartica - Poziv */}
+          <div className=" shadow-md rounded-lg p-6 text-center border transition-transform transform hover:scale-105 hover:shadow-lg bg-[#f2eeee]">
+            <h3 className="text-lg font-semibold text-[#221c17]">Pozovite nas</h3>
+            <p className="text-gray-600 mt-1">Pon - Pet, 8h - 17h</p>
+            <a href="tel:+1555000000" className="text-blue-600 font-medium mt-2 inline-block">+1 (555) 000-0000</a>
+          </div>
+        </div>
+      </div>
+
+      {/* Desni deo - Slika */}
+      <div className="w-1/2 h-[90vh]">
+        <img 
+          src={Slika} 
+          alt="Kontakt slika" 
+          className="w-full h-full object-cover"
+        />
+      </div>
+    </div>
